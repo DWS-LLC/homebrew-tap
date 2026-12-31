@@ -1,6 +1,6 @@
 cask "gct" do
-  version "0.33.0"
-  sha256 "757128ace8b88d265597feb638728770a48fbae7dcf9ce15e1edfba3e73af57d"
+  version "0.34.0"
+  sha256 "3a388ed84b351bf0770671599b53cb6b900ec552824e7b09fd21db67b06e221a"
 
   url "https://github.com/DWS-LLC/grandcentralterminal/releases/download/v#{version}/GrandCentralTerminal-#{version}-macos-arm64.zip"
   name "Grand Central Terminal"
